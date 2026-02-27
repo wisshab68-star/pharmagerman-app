@@ -1,0 +1,2 @@
+// Crée un fichier séparé pour ta clé API
+const API_KEY = "TON_API_KEY_OPENAI_ICI";
